@@ -1,0 +1,26 @@
+{
+  "name": "숭이 체스",
+  "short_name": "숭이 체스",
+  "description": "귀여운 캐릭터 말과 타이머, 윙크 숭이 아이콘으로 즐기는 브라우저 체스 게임",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1012",
+  "theme_color": "#0f1012",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
