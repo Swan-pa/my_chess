@@ -1,4 +1,4 @@
-const CACHE_NAME = 'soongi-chess-v1';
+const CACHE_NAME = 'soongi-chess-v2';
 const CORE_ASSETS = [
   './',
   './index.html',

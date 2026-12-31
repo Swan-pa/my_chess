@@ -1,7 +1,7 @@
 {
   "name": "숭이 체스",
   "short_name": "숭이 체스",
-  "description": "귀여운 캐릭터 말과 타이머, 윙크 숭이 아이콘으로 즐기는 브라우저 체스 게임",
+  "description": "모던한 체스말과 윙크 숭이 아이콘, 번개·놀란 숭이 체크 효과로 즐기는 브라우저 체스 게임",
   "lang": "ko",
   "start_url": "./index.html",
   "scope": "./",
